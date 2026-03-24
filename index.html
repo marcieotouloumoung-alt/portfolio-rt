@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcie Mavida</title>
+    <link rel="stylesheet" href="style.css">
+
+    <header id="top">
+
+        <nav>
+            <div class="logo">Marcie Mavida</div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#A propos">A propos</a></li>
+                    <li><a href="#Projets reseaux ">Projets reseaux </a></li>
+                    <li><a href="#projets-web">projets-web</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>OTOULOUMOUNGOYE Marcie Mavida</h1>
+            <p>Technicien Réseaux,Télécoms et Sécurité en formation.</p>
+            <a href="#projets-reseaux" class="btn"> voir mes projets réseaux</a>
+        </div>
+    </section>
+    <section id="A propos" class="container">
+        <img src="image/QABC2831.JPG" alt="photo de profil" class="profile-pic">
+        <div class="propos-text">
+            <p>Bonjour je suis étudiante en réseaux à l'université de dakar ESTM. Dans ce site je vais vous présenter
+                mes
+                projets web,linux,cisco et autre. La securité et reseaux sont aujourd'hui des domaines indispensable et
+                incontournable dans le monde actuelle. Juste en bas mescompetences acquises: </p> <br>
+        </div>
+        <div class="skills-container">
+            <div class="skill" style="width: 85%;"></div>
+            <ul>
+                <li> <strong>Administration reseau</strong></li>
+                <li> <strong>Linux</strong></li>
+                <li> <strong>HTML/CSS</strong></li>
+                <Li> <strong>TCP/IP</strong></Li>
+                <li> <strong>Cisco IOS</strong></li>
+                <li> <strong>Securité</strong></li>
+            </ul>
+            <div class="academic-info">
+                <dl>
+                    <dt><strong>Filière:</strong></dt>
+                    <dd>Télécommunication et réseau</dd>
+
+                    <dt><strong>Etablissement :</strong></dt>
+                    <dd> ESTM</dd>
+
+                    <dt><strong>Année :</strong></dt>
+                    <dd>première année (L1/2025-2026)</dd>
+                </dl>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section id="projets-reseaux" class="container bg-light">
+        <h2>Projets-Réseaux </h2>
+        <article class="card">
+            <div class="card-image">
+                <img src="image/Screenshot 2026-03-22 174845.png " alt="Description de l'image 1">
+                <img src="image/Screenshot 2026-03-22 174902.png" alt="Description de l'image 2">
+                <img src="image/Screenshot 2026-03-22 174921.png" alt="Description de l'image 3">
+            </div>
+
+            <div class="carte-content">
+                <h3>Démonstration de la maitrise de l'administration système</h3>
+                <p>pour ce projet, j'ai travaillé sous un environnement <strong>LINUX (Ubuntu)</strong> En tant que
+                    technicien,ma première mission a été de configurer un espace de travail structuré et sécurisé
+                    pour gérer les fichier de configuration réseaux. j'ai utilisé la commande
+                    &lt;<strong>cat/etc/passwd</strong>&gt; pour auditer les comptes présents sur le système. j'ai
+                    pu verifier les services critiques comme DHCP ou NETWORK Management. J'ai généré toute
+                    l'arborescence des projets 2025 en une seule logne de commande en utilisant &lt;<strong>mkdir
+                        -p</strong> &gt;. Cela démontre une capqcité à automatiser les taches répétitives pour
+                    gagner en production. En suite, j'ai réalisé des opération courantes de gestion de fichiers:
+                    &lt;<strong>Edition</strong>&gt; création de fichiers de test avec nano.<br>
+                    &lt;<strong>Liens</strong> &gt; Mise en place d'un lien symbolique ln -s pour créer un raccourci
+                    vers les cours facilitant la navigation. <br> &lt;<strong>Gestion d'erreur</strong> lors d'une
+                    tentative de compression, j'ai identifié que l'utilisateur bzip2 était manquant. J'ai su
+                    m'adapter en utiisant gzip pour finaliser l'archivage de mes travaux <br> En conclusion, la
+                    maitrises de ces commandes est indispensable poue administrer des services réseaux, modifier des
+                    fichiers de configuration de routeurs logiciels ou analyser des journaux de connection. <br></p>
+                <P><strong>Principes :</strong> tout est fichier</P>
+                <div class="badge">
+                    <span class="badge">cat,less,head,tail</span>
+                    <span class="badge">gzip,tar,rm -r,ln</span>
+                    <span class="badge">ls -r,ls -a,ls</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-image">
+                <img src="image/Screenshot 2026-03-04 141248.png" alt="configuration du routeur">
+                <img src="image/Screenshot 2026-03-21 080402.png" alt="procédure">
+            </div>
+            <div class="carte-content">
+                <h3>Configuration routeur</h3>
+                <p>Nous avons plusieurs <strong>Vlan</strong> info, serveur , admin, compt , serveur, techn et le
+                    lien vers le routeur c'est le lien <strong>trunk</strong>qui transporte toutes les données de
+                    tous les Vlans vers le routeur pour qu'ils puissent communiquer.Pour la configuration du
+                    routeur, j'ai commencé par renommer le routeur en <strong>R-1</strong> en utilisant la commande
+                    <strong>hostname</strong>. <strong>Les sous-interfaces</strong>, au lieu de configurer
+                    l'interface physique 0/0/0 J'ai créé des sous-interfaces virtuel:0/0/0.1 , 0/0/0.2.
+                    <strong>L'encapsulation Dot1Q</strong> c'est le point tecnique crucial. La commande
+                    encapsulation dot1Q 10 dit au routeur :écoute ce qui vient du Vlan 10. <strong>Adressage
+                        IP</strong> j'ai assigné la passerelle pour chaque réseaux. <strong>segmentation
+                        Réseau</strong> j'ai divisé le réseau en Vlan pour isoler les services. Cela limite la
+                    diffusion et augmente la sécurité. <strong>Router-on-a-stick</strong> j'ai utilisé une
+                    seule interface physique sur le routeur pour gérer 5 réseaux virtuels. c'est une solution
+                    économique et efficace. <strong>Trunhing</strong> le lien entre le switch et routeur est un
+                    trunk. Il étiquette les paquets pour que le routeur sache à quel Vlan appartient chaque donnée.
+                    <strong>Passerelle par défaut</strong> chaque sous-interface du routeur devient la
+                    passerelle pour son Vlan respectif. <br>
+                    <br>
+                </p>
+                <p><strong>Principe :</strong> Routage inter-vlan</p>
+                <span class="badge">segmentation reseaux</span>
+                <span class="badge">Router-on-a-stick</span>
+                <span class="badge">Trunking</span>
+                <span class="badge">Passerelle par défaut</span>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-image">
+                <img src="image/Screenshot 2026-02-15 012457.png" alt="communication entre pc">
+                <img src="image/Screenshot 2026-03-22 032634.png" alt="ping images">
+            </div>
+            <div class="carte-content">
+                <h3>communication pc</h3>
+                <p>nous avons utilisé quatre ordinateurs et un switchs et en suite nous avons donner des address ip
+                    à chaque ordinateutrs
+                    &lt;address ip diférent&gl;. <strong>swich</strong> il est l'équipement central du réseau
+                    local il relie les macjines à l'intérieur d'un meme réseau.les liens que nous voyons entres les
+                    switchs c'est ce que nous appellons <strong>un trunk ou extension de domaine de
+                        diffusion</strong>. les pc sont branchés sur des port <strong>fa</strong> alors que les
+                    liens entre switchs et vrs le routeur sont souvent en <strong>gig</strong> pour éviter les
+                    bouchons. <strong>La table Mac</strong> le switch enregistre l'adresse physique de chaque
+                    pc pour savoir ou envoyer les paquets. <strong>Le domaine de collision </strong> chaque
+                    port de switch est domaine de collision séparé ce qui évite que les messages se cognent entre
+                    eux. <strong>segmentation</strong> en utilisant des switchs différents pour la zone orange
+                    et la zone jaune, tu isoles le trafic local. En conclusion, j'ai utilisé des switchs pour
+                    inerconnecter mes hotes finaux pc. Ces équipements permettent une communication fluide en couche
+                    2. <br></p>
+                <p><strong>principe:</strong> sous-réseau logique</p>
+                <span class="badge">ipconfig</span>
+                <span class="badge">ping</span>
+                <span class="badge">address</span>
+            </div>
+        </article>
+
+    </section>
+
+    <section id="projets-web" class="container bg-light">
+        <h2>Projets-web</h2>
+        <article class="card">
+            <div class="card-image">
+                <img src="image/Screenshot 2026-03-22 183028.png" alt="page html">
+                <img src="image/Screenshot 2026-03-22 183055.png" alt="page css">
+                <img src="image/Screenshot 2026-03-22 183143.png" alt="resultat">
+            </div>
+            <div class="carte-content">
+                <h3>tableau</h3>
+                <p>pour obtenir le resultat, nous avons commencer par ouvrir une page index.html, en suite nous
+                    avons mi le titre du contenu,et avec les balise &lt;<strong>th</strong>&gt;; qui sert à metre
+                    l'entete du
+                    tableau , pour définir les titres des colonnes: prénom, Nom, Nationalité
+                    &lt;<strong>tr</strong>&gt;; qui
+                    sert à mettre les ligne du tableau et &lt; <strong>td</strong> &gt;; qui
+                    sert à insérer les données des utilisateurs comme marcie. Nous avons aussi utilisé link pour
+                    relie ce fichier &lt;<strong>HTML</strong>&gt;; à une feuille de style
+                    &lt;<strong>css</strong>&gt;;. Nous avons
+                    aussi la balise &lt;<strong>br</strong>&gt;; pour revenir à la ligne. en outre, nous avons créer
+                    une page style.css il faut rappeler que le css c'est pour le style de la page que nous voulons
+                    créer donc pour cella,nous avons utilisez &lt;<strong>border:2px #000 solid</strong> &gt; pour
+                    mettre une bordure noire solide de 2 pixels d'épaisseur. si il n'y en avait pas, le tableau
+                    serait invisible pas de traits. &lt;<strong>padding</strong>&gt; c'est la marge intérieur.
+                    Cela permet au texte de ne pas coller aux bordures, ce qui rend le tableau beaucoup plus aéré et
+                    lisible. &lt;<strong>border-collapse</strong> c'est pour mettre un espace entre les bordures
+                    de chaque case. "collaps" permet de fusinner ces bordures pour n'avoir qu'un seul trait net.
+                    &lt;<strong>width & height :400px</strong>&gt; c'est pour fixer une taille précise au
+                    tableau. &lt;<strong>margin:auto</strong>&gt;permet de centrer horizontalement le tableau
+                    sur la page. &lt;<strong>background-image & background-size: cover</strong>&gt; pour mettre
+                    une image de fond au tableau. "cover" permet à l'image de remplir tout l'espace sans etre
+                    déformée &lt;<strong>font-family</strong>&gt; pour donner un aspect fort et visible à nom
+                    texte en conclusion, j'ai voulu transformer un tableau simple en un élément visuel fort.
+
+                </p>
+                <p><strong>principes</strong> separation du fond et de la forme</p>
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+            </div>
+        </article>
+        </div>
+    </section>
+    <section id="parcours">
+        <h2>Mon parcours</h2>
+        <div class="timeline">
+            <div class="checkpoint">
+                <div class="content">
+                    <h3>2021 -Baccalauréat</h3>
+                    <p>Obtention du bac avec mention bien.</p>
+                </div>
+            </div>
+            <div class="checkpoint">
+                <div class="content">
+                    <h3>2025-Inscription à ESTM</h3>
+                    <P>Admission en réseau et télécommunication</P>
+                </div>
+            </div>
+            <div class="checkpoint">
+                <h3>2026-Licence 1 en cours</h3>
+                <p>spécialisation en administration linux et sécurité des infrastructures</p>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Me contacter</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="nom">Nom: </label>
+                <input type="text" id="nom" name="nom" placeholder="Marcie Mavida" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" placeholder="marcie@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="sujet">sujet :</label>
+                <select name="sujet" id="sujet">
+                    <option value="stage">Demande de stage</option>
+                    <option value="Projet">collabotation projet</option>
+                    <option value="autre">autre</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message :</label>
+                <textarea name="message" id="message" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Envoyer</button>
+        </form>
+    </section>
+    <footer>
+        <div class="footer-links">
+            <a href="mailto:marcie@gmail.com">Email</a>
+            <a href="https://linkedin.com/in/tonprofil">LinkedIn</a>
+            <a href="https://github.com/tonprofil">GitHub</a>
+        </div>
+        <p>&copy; 2026 - Marcie Mavida Etudiante en télécommunication et réseau</p>
+        <a href="#header" class="back-to-top"> Retour en haut</a>
+    </footer>
+
+
+</head>
+</body>
+
+</html>
